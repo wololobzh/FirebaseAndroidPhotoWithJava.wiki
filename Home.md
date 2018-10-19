@@ -8,5 +8,9 @@ Toute la mise en œuvre et la gestion du serveur Firebase est à la charge exclu
 
 L'application présente dans ce repo permet de prendre des photos, d'uploader la photo sur firebase et la download sur firebase.
 
+# Remerciement
+
+Je remercie Thierry Richard pour son cours sur firebase : https://www.amazon.fr/Java-EE-D%C3%A9veloppez-applications-Nouvelle/dp/2409006914/ref=sr_1_1?s=books&ie=UTF8&qid=1539941163&sr=1-1&keywords=thierry+richard+java+ee
+
 
 
