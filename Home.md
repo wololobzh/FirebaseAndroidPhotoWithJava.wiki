@@ -4,3 +4,9 @@ Firebase est un ensemble de services d'hébergement pour n'importe quel type d'a
 
 Toute la mise en œuvre et la gestion du serveur Firebase est à la charge exclusive de la société Alphabet. Les applications qui utilisent Firebase intègrent une bibliothèque qui permet diverses interactions possibles.
 
+# L'application
+
+L'application présente dans ce repo permet de prendre des photos, d'uploader la photo sur firebase et la download sur firebase.
+
+
+
